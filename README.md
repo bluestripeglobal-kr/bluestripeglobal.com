@@ -1,0 +1,2 @@
+# bluestripeglobal.com
+bluestirpeglobal page
