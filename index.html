@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlueStripe Global | Korean export trading company</title>
+<meta name="description" content="BlueStripe Global sources Korean food, air fresheners, cosmetics and recycled non-ferrous metals for importers, distributors and industrial buyers, starting in Asia.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#132a88">
+<link rel="icon" href="assets/symbol.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ color-scheme:light;
+ --navy:#132a88;--navy-d:#0b1640;--navy-t:#eceff8;
+ --sky:#1ab5ed;          /* lines and dots only */
+ --sky-t:#0877a8;        /* sky text on white (contrast 5:1) */
+ --ink:#111827;--mute:#4b5565;--line:#e3e7ef;--soft:#f6f8fb;--bg:#fff;
+ --hh:64px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;letter-spacing:-.01em;color:var(--navy)}
+h1{font-size:clamp(28px,3.6vw,42px);line-height:1.15;font-weight:700;margin:0 0 16px}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.2;font-weight:700;margin:0 0 10px}
+h3{font-size:17px;line-height:1.3;font-weight:700;margin:0 0 6px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(16px,4vw,36px)}
+.k{font:600 13px/1.4 Montserrat,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--sky-t);margin:0 0 8px}
+.lead{font-size:17px;color:var(--mute)}
+section,.hero{scroll-margin-top:var(--hh)}
+section{padding-block:clamp(44px,6vw,72px)}
+
+/* buttons */
+.btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;font:600 15px Montserrat,sans-serif;text-decoration:none;border-radius:3px;background:var(--navy);color:#fff;border:1.5px solid var(--navy);cursor:pointer}
+.btn:hover{background:#0f2270}
+.btn.o{background:#fff;color:var(--navy)}
+.btn.o:hover{background:var(--soft)}
+.tl{font:600 15px Montserrat,sans-serif;color:var(--navy);text-decoration:none;padding:12px 4px;border-bottom:1.5px solid transparent}
+.tl:hover{border-bottom-color:var(--navy)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:calc(var(--hh) - 1px)}
+.brand{display:flex;align-items:center;text-decoration:none;flex:none}
+.brand img{height:34px;width:auto;display:block}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{text-decoration:none;padding:10px 12px;font-weight:500;font-size:15px;color:var(--ink);white-space:nowrap}
+.nav a:hover{color:var(--navy)}
+.nav .btn{min-height:40px;padding:0 16px;margin-left:8px;font-size:14px;color:#fff}
+.menu{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:3px;background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.menu span,.menu span::before,.menu span::after{display:block;width:20px;height:2px;background:var(--navy);position:relative;transition:transform .2s}
+.menu span::before,.menu span::after{content:"";position:absolute;left:0}
+.menu span::before{top:-6px}.menu span::after{top:6px}
+.menu[aria-expanded=true] span{background:transparent}
+.menu[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.menu[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:860px){
+ .brand img{height:28px}
+ .menu{display:inline-flex}
+ .nav{display:none;position:absolute;left:0;right:0;top:var(--hh);flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px clamp(16px,4vw,36px) 16px}
+ .nav.open{display:flex}
+ .nav a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:16px}
+ .nav .btn{margin:12px 0 0;min-height:46px;border-bottom:0}
+}
+
+/* hero */
+.hero{border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;padding-block:clamp(36px,5vw,64px)}
+.hero p.lead{margin-bottom:20px}
+.points{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:8px}
+.points li{position:relative;padding-left:22px;font-size:15.5px}
+.points li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--sky)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:4/3;padding:12px 14px;text-decoration:none;border-radius:3px;overflow:hidden;background:var(--soft) center/cover no-repeat;color:var(--navy);transition:background-size .3s}
+.tile small,.tile b{position:relative;z-index:1}
+.tile small{font:600 11px Montserrat,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.tile b{font:700 15px/1.3 Montserrat,sans-serif;padding-right:72px}
+.tile .ico{position:absolute;right:14px;bottom:12px;width:60px;color:var(--navy);opacity:.28}
+.tile.ind{background-color:var(--navy);color:#fff}
+.tile.ind small{color:#b8c3ec}
+.tile.ind .ico{color:#fff;opacity:.35}
+.tile:hover b{text-decoration:underline;text-underline-offset:3px}
+/* photo: shade top and bottom so labels stay readable on bright photos */
+.has-img::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,22,64,.55),rgba(11,22,64,0) 38%,rgba(11,22,64,0) 52%,rgba(11,22,64,.72))}
+.tile.has-img,.tile.has-img small{color:#fff}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.tile{aspect-ratio:auto;min-height:96px}.tile .ico{width:30px;bottom:10px;right:10px}.tile b{padding-right:40px}}
+
+/* products */
+.grp{display:flex;align-items:baseline;gap:12px;margin:30px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.grp h3{margin:0;font-size:14px;text-transform:uppercase;letter-spacing:.05em}
+.grp span{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.card .img{position:relative;aspect-ratio:16/10;background:var(--soft) center/cover no-repeat;transition:transform .35s}
+.card .frame{overflow:hidden}
+.card:hover .img.has-img{transform:scale(1.03)}
+.card .img .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;color:var(--navy);opacity:.28}
+.card .img.has-img::before{background:none}
+.card .body{display:flex;flex-direction:column;padding:16px 18px 18px;flex:1}
+.card p{color:var(--mute);font-size:15px;margin:0 0 14px}
+.act{margin-top:auto;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.more{font:600 14px Montserrat,sans-serif;color:var(--navy);background:none;border:0;padding:8px 0;cursor:pointer}
+.more::after{content:" \2192";transition:margin .2s}
+.more:hover::after{margin-left:3px}
+.enq{font:600 13px Montserrat,sans-serif;color:var(--navy);background:#fff;border:1.5px solid var(--navy);border-radius:3px;min-height:36px;padding:0 14px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.enq:hover{background:var(--navy);color:#fff}
+.card.ind{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.card.ind .frame{height:100%}
+.card.ind .img{aspect-ratio:auto;height:100%;min-height:180px;background-color:var(--navy-t)}
+.card.ind .body{border-left:3px solid var(--navy)}
+@media (max-width:900px){.cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:600px){
+ .cards{grid-template-columns:minmax(0,1fr);gap:12px}
+ .card,.card.ind{display:grid;grid-template-columns:96px minmax(0,1fr)}
+ .card .frame,.card .img{height:100%}
+ .card .img{aspect-ratio:auto;min-height:0}
+ .card.ind .img{min-height:0}
+ .card .img .ico{width:40px}
+ .card .body{padding:12px 14px}
+ .card.ind .body{border-left:0}
+ .card p{font-size:14.5px;margin-bottom:8px}
+ .grp span{display:none}
+}
+
+/* detail dialog */
+dialog{border:0;border-radius:4px;padding:0;max-width:min(560px,calc(100vw - 32px));width:100%;color:var(--ink)}
+dialog::backdrop{background:rgba(11,22,64,.45)}
+dialog .in{padding:26px 26px 22px}
+dialog ul{margin:0 0 16px;padding-left:20px}
+dialog li{margin:4px 0}
+dialog h4{font:600 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--sky-t);margin:16px 0 6px}
+dialog .x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;background:none;font-size:24px;line-height:1;color:var(--mute);cursor:pointer}
+
+/* how */
+#how{background:var(--soft)}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:24px 0 0;list-style:none;padding:0;counter-reset:s}
+.how li{border-top:2px solid var(--navy);padding-top:14px}
+.how li::before{counter-increment:s;content:"0" counter(s);display:block;font:700 13px Montserrat,sans-serif;color:var(--sky-t);margin-bottom:6px}
+.how p{color:var(--mute);font-size:15px;margin:0}
+@media (max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.how{grid-template-columns:minmax(0,1fr);gap:16px}}
+
+/* markets */
+.reach{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:center}
+.map{width:100%;height:auto;display:block;color:var(--navy)}
+.stages{margin-top:18px}
+.stage{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.stage b{display:flex;align-items:center;gap:8px;font:700 14px Montserrat,sans-serif;color:var(--navy)}
+.stage svg{flex:none}
+.stage p{margin:0;color:var(--mute);font-size:15px}
+@media (max-width:860px){.reach{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{background:var(--soft);border-top:1px solid var(--line)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.topic{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--navy);border-radius:3px;font-size:15px}
+.topic[hidden]{display:none}
+.topic button{font:600 13px Inter,sans-serif;background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;padding:4px}
+.rows{background:#fff;border:1px solid var(--line);border-radius:3px}
+.rows>div{display:grid;grid-template-columns:8.5em minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.rows>div:last-child{border-bottom:0}
+.rows b{font-weight:600;font-size:14px;color:var(--mute)}
+.rows a{color:var(--navy);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.rows a:hover{text-decoration:underline}
+.cp{font:600 13px Inter,sans-serif;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:3px;background:#fff;color:var(--navy);cursor:pointer;white-space:nowrap}
+.cp:hover{border-color:var(--navy)}
+@media (max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.rows>div{grid-template-columns:minmax(0,1fr) auto;row-gap:2px}.rows b{grid-column:1/-1}}
+
+footer{background:var(--navy-d);color:#c8d0ea;font-size:14px;padding-block:28px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{height:28px;width:auto;display:block}
+footer p{margin:0}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,20px);background:var(--navy-d);color:#fff;padding:10px 16px;border-radius:3px;font-size:14px;opacity:0;pointer-events:none;transition:.2s;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="BlueStripe Global, back to top"><img src="assets/logo.svg" alt="BlueStripe Global" width="268" height="34"></a>
+  <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span></span></button>
+  <nav class="nav" id="nav" aria-label="Main">
+   <a href="#products">Products</a><a href="#how">How we work</a><a href="#markets">Markets</a><a href="#contact">Contact</a>
+   <a class="btn" href="#contact" data-quote>Request a quote</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <p class="k">Korean export trading company</p>
+   <h1>One partner for sourcing and exporting Korean products</h1>
+   <p class="lead">Food, air fresheners and cosmetics for importers, distributors and retailers, and recycled non-ferrous metals for industrial buyers.</p>
+   <ul class="points">
+    <li>Products from several Korean producers in one order</li>
+    <li>Shipped together by LCL or FCL where products are compatible</li>
+    <li>One contact for quotation, documents and shipment</li>
+   </ul>
+   <div class="btns"><a class="btn" href="#contact" data-quote>Request a quote</a><a class="tl" href="#products">Browse product lines</a></div>
+  </div>
+  <!-- PHOTO RULE: hero tiles use hero-*.jpg (overview or category scene); product cards use product-*.jpg (actual products). Never use the same file in both. -->
+  <div class="mosaic" aria-label="Product lines">
+   <a class="tile" href="#products" data-open="food" data-img=""><small>Consumer goods</small><b>Food</b></a>
+   <a class="tile" href="#products" data-open="fragrance" data-img=""><small>Consumer goods</small><b>Air fresheners</b></a>
+   <a class="tile" href="#products" data-open="cosmetics" data-img=""><small>Consumer goods</small><b>Cosmetics</b></a>
+   <a class="tile ind" href="#industrial" data-open="metal" data-img=""><small>Industrial materials</small><b>Recycled non-ferrous metals</b></a>
+  </div>
+ </div>
+</div>
+
+<section id="products">
+ <div class="wrap">
+  <p class="k">Products</p>
+  <h2>Four product lines from Korea</h2>
+  <p class="lead">Consumer goods for importers, distributors and retailers, and recycled metal materials for industrial buyers.</p>
+
+  <div class="grp"><h3>Consumer goods</h3><span>Food, air fresheners, cosmetics</span></div>
+  <div class="cards">
+   <article class="card" data-cat="food">
+    <div class="frame"><div class="img" data-img="" role="img" aria-label="Korean food products"></div></div>
+    <div class="body"><h3>Food</h3><p>Packaged Korean food for importers, distributors and retailers.</p>
+     <div class="act"><button class="more" type="button" data-open="food">View details</button><a class="enq" href="#contact" data-ask="food">Enquire</a></div></div>
+   </article>
+   <article class="card" data-cat="fragrance">
+    <div class="frame"><div class="img" data-img="" role="img" aria-label="Air freshener products"></div></div>
+    <div class="body"><h3>Air fresheners</h3><p>Air fresheners and fragrance products for homes, cars and businesses.</p>
+     <div class="act"><button class="more" type="button" data-open="fragrance">View details</button><a class="enq" href="#contact" data-ask="fragrance">Enquire</a></div></div>
+   </article>
+   <article class="card" data-cat="cosmetics">
+    <div class="frame"><div class="img" data-img="" role="img" aria-label="Korean cosmetics products"></div></div>
+    <div class="body"><h3>Cosmetics</h3><p>Korean skincare and personal care products.</p>
+     <div class="act"><button class="more" type="button" data-open="cosmetics">View details</button><a class="enq" href="#contact" data-ask="cosmetics">Enquire</a></div></div>
+   </article>
+  </div>
+
+  <div class="grp" id="industrial"><h3>Industrial materials</h3><span>For manufacturers and processors</span></div>
+  <article class="card ind" data-cat="metal">
+   <div class="frame"><div class="img" data-img="" role="img" aria-label="Recycled non-ferrous metal materials"></div></div>
+   <div class="body"><h3>Recycled non-ferrous metals</h3><p>Raw materials produced from recycled non-ferrous metals, supplied to industrial buyers.</p>
+    <div class="act"><button class="more" type="button" data-open="metal">View details</button><a class="enq" href="#contact" data-ask="metal">Enquire</a></div></div>
+  </article>
+ </div>
+</section>
+
+<dialog id="detail" aria-labelledby="d-title">
+ <div class="in">
+  <button class="x" type="button" aria-label="Close">&times;</button>
+  <p class="k" id="d-group"></p>
+  <h3 id="d-title"></h3>
+  <p id="d-desc" style="color:var(--mute)"></p>
+  <h4>Product types</h4>
+  <ul id="d-list"></ul>
+  <h4>Helpful in your enquiry</h4>
+  <ul id="d-ask"></ul>
+  <a class="btn" id="d-cta" href="#contact">Enquire</a>
+ </div>
+</dialog>
+
+<section id="how">
+ <div class="wrap">
+  <p class="k">How we work</p>
+  <h2>From enquiry to shipment</h2>
+  <p class="lead">You deal with one company from the first enquiry to shipment.</p>
+  <ol class="how">
+   <li><h3>Enquiry</h3><p>Tell us your market, business type and the products you need.</p></li>
+   <li><h3>Sourcing and quotation</h3><p>We find suitable Korean producers and send you a quotation with clear trade terms.</p></li>
+   <li><h3>Export documents</h3><p>We prepare the export documents for each order and work with you on the documents your market asks for.</p></li>
+   <li><h3>Shipment</h3><p>Compatible products can be shipped together by LCL, or by FCL for larger orders.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="markets">
+ <div class="wrap reach">
+  <div>
+   <p class="k">Markets</p>
+   <h2>Starting in Asia, growing worldwide</h2>
+   <p class="lead">We start in Asia, close to Korea, and expand into new regions with our customers.</p>
+   <div class="stages">
+    <div class="stage"><b><svg width="26" height="6" aria-hidden="true"><path d="M1 3h24" stroke="#132a88" stroke-width="3"/></svg>Now</b><p>East Asia and Southeast Asia</p></div>
+    <div class="stage"><b><svg width="26" height="6" aria-hidden="true"><path d="M1 3h24" stroke="#132a88" stroke-width="2" stroke-dasharray="5 4"/></svg>Next</b><p>South Asia and the Middle East</p></div>
+    <div class="stage"><b><svg width="26" height="6" aria-hidden="true"><path d="M1 3h24" stroke="#132a88" stroke-width="2" stroke-dasharray="1.5 4" stroke-linecap="round" opacity=".6"/></svg>Ahead</b><p>Europe, the Americas and other markets</p></div>
+   </div>
+  </div>
+  <svg class="map" viewBox="0 0 560 330" role="img" aria-label="Route diagram from Korea. Now: East Asia and Southeast Asia. Next: South Asia and the Middle East. Ahead: Europe and the Americas.">
+   <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M300 150 C 330 120, 380 105, 430 110" stroke-width="3"/>
+    <path d="M300 150 C 330 190, 350 230, 360 270" stroke-width="3"/>
+    <path d="M300 150 C 260 170, 230 210, 215 255" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M300 150 C 230 100, 150 110, 95 160" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M300 150 C 220 60, 120 50, 60 80" stroke-width="2" stroke-dasharray="1.5 6" opacity=".55"/>
+    <path d="M300 150 C 380 60, 460 40, 525 62" stroke-width="2" stroke-dasharray="1.5 6" opacity=".55"/>
+   </g>
+   <circle cx="300" cy="150" r="20" fill="#1ab5ed" opacity=".22"/><circle cx="300" cy="150" r="8" fill="#1ab5ed"/>
+   <g fill="currentColor">
+    <circle cx="430" cy="110" r="5"/><circle cx="360" cy="270" r="5"/>
+    <circle cx="215" cy="255" r="4.5"/><circle cx="95" cy="160" r="4.5"/>
+    <circle cx="60" cy="80" r="4" opacity=".55"/><circle cx="525" cy="62" r="4" opacity=".55"/>
+   </g>
+   <g font-family="Montserrat,sans-serif" font-size="14" font-weight="600" fill="currentColor">
+    <text x="316" y="146" font-size="16" font-weight="700">Korea</text>
+    <text x="440" y="114">East Asia</text>
+    <text x="372" y="275">Southeast Asia</text>
+    <text x="215" y="281" text-anchor="middle">South Asia</text>
+    <text x="95" y="186" text-anchor="middle">Middle East</text>
+    <text x="60" y="66" text-anchor="middle" opacity=".7">Europe</text>
+    <text x="520" y="46" text-anchor="middle" opacity=".7">Americas</text>
+   </g>
+  </svg>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <div>
+   <p class="k">Contact</p>
+   <h2>Request a quote</h2>
+   <p class="lead">Send us your country, company, the products you need and estimated quantities. We will reply with available options and next steps.</p>
+   <p class="topic" id="topic" hidden>Enquiry about: <b id="topic-name"></b><button type="button" id="topic-clear">Clear</button></p>
+   <div class="btns"><a class="btn" id="mail-cta" href="mailto:bluestripe0522@gmail.com?subject=Enquiry%20from%20website">Email us</a><a class="btn o" href="tel:+821028427719">Call</a></div>
+  </div>
+  <div class="rows">
+   <div><b>Contact person</b><span>Dong-Heon Jeong, Managing Director</span><span></span></div>
+   <div><b>Email</b><a href="mailto:bluestripe0522@gmail.com">bluestripe0522@gmail.com</a><button class="cp" type="button" data-copy="bluestripe0522@gmail.com">Copy</button></div>
+   <div><b>Phone</b><a href="tel:+821028427719">+82 10 2842 7719</a><button class="cp" type="button" data-copy="+82 10 2842 7719">Copy</button></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a href="#top"><img src="assets/logo-white.svg" alt="BlueStripe Global" width="220" height="28"></a>
+  <p>&copy; <span id="yr">2026</span> BlueStripe Global</p>
+ </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+/* Category details: category-level product types only. Add specific products only after they are confirmed. */
+const D={
+ food:{g:'Consumer goods',t:'Food',d:'Packaged Korean food for importers, distributors and retailers.',l:['Noodles and snacks','Sauces and seasonings','Beverages','Shelf-stable meals'],a:['Product type and target retail channel','Estimated quantity per order','Destination country and port','Label language needs']},
+ fragrance:{g:'Consumer goods',t:'Air fresheners',d:'Air fresheners and fragrance products for homes, cars and businesses.',l:['Room fresheners','Car fresheners','Diffusers'],a:['Product type and scent preferences','Estimated quantity per order','Destination country and port','Packaging or label needs']},
+ cosmetics:{g:'Consumer goods',t:'Cosmetics',d:'Korean skincare and personal care products.',l:['Skincare','Body care','Hair care'],a:['Product type and target channel','Estimated quantity per order','Destination country and port','Label language needs']},
+ metal:{g:'Industrial materials',t:'Recycled non-ferrous metals',d:'Raw materials produced from recycled non-ferrous metals, supplied to industrial buyers.',l:['Secondary non-ferrous raw materials'],a:['Material and required specification','Monthly or per-shipment volume','Destination country and port','Intended use']}
+};
+const ICO={
+ food:'<path d="M6 20h28a14 14 0 0 1-28 0z"/><path d="M14 14c2-3 4-3 6 0M21 12c2-3 4-3 6 0"/>',
+ fragrance:'<path d="M15 16h10v4l3 4v10a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V24l3-4z"/><path d="M18 16V8M22 16V6M20 16V4"/>',
+ cosmetics:'<rect x="9" y="16" width="10" height="20" rx="2"/><path d="M11 16v-4h6v4"/><rect x="23" y="24" width="10" height="12" rx="5"/><path d="M23 28h10"/>',
+ metal:'<path d="M6 30l6-10h16l6 10z"/><path d="M12 20l4-7h8l4 7"/><path d="M20 6v3M30 10l-2 2M10 10l2 2"/>'
+};
+const MAIL='bluestripe0522@gmail.com';
+const $=id=>document.getElementById(id);
+
+/* image slots: photo if data-img is set, otherwise a line icon (all screen sizes) */
+const used=new Set();
+document.querySelectorAll('[data-img]').forEach(el=>{
+ const u=el.dataset.img,cat=el.dataset.open||el.closest('[data-cat]')?.dataset.cat;
+ if(u&&!used.has(u)){used.add(u);el.style.backgroundImage=`url("${u}")`;el.classList.add('has-img');return}
+ if(u)console.warn('Same photo used twice, showing icon instead:',u);
+ if(ICO[cat])el.insertAdjacentHTML('beforeend',`<svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ICO[cat]}</svg>`);
+});
+
+/* enquiry topic: one state for every quote/enquire control */
+const cta=$('mail-cta'),topic=$('topic');
+const setTopic=key=>{
+ const c=key&&D[key];
+ cta.href=`mailto:${MAIL}?subject=${encodeURIComponent(c?'Enquiry: '+c.t:'Enquiry from website')}`;
+ cta.textContent=c?'Email us about '+c.t.toLowerCase():'Email us';
+ topic.hidden=!c; if(c)$('topic-name').textContent=c.t;
+};
+const goContact=()=>$('contact').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+document.querySelectorAll('[data-quote]').forEach(a=>a.addEventListener('click',()=>setTopic(null)));
+document.querySelectorAll('[data-ask]').forEach(a=>a.addEventListener('click',()=>setTopic(a.dataset.ask)));
+$('topic-clear').addEventListener('click',()=>setTopic(null));
+
+/* detail dialog (hero tiles and "View details") */
+const dlg=$('detail');let cur=null;
+const fill=(id,arr)=>$(id).innerHTML=arr.map(x=>`<li>${x}</li>`).join('');
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',e=>{
+ e.preventDefault();cur=b.dataset.open;const c=D[cur];
+ $('d-group').textContent=c.g;$('d-title').textContent=c.t;$('d-desc').textContent=c.d;
+ fill('d-list',c.l);fill('d-ask',c.a);
+ $('d-cta').textContent='Enquire about '+c.t.toLowerCase();
+ dlg.showModal();
+}));
+$('d-cta').addEventListener('click',e=>{e.preventDefault();setTopic(cur);dlg.close();goContact()});
+dlg.querySelector('.x').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* mobile menu */
+const btn=document.querySelector('.menu'),nav=$('nav');
+const setMenu=o=>{nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'Close menu':'Open menu')};
+btn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+matchMedia('(min-width:861px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
+
+/* copy: show success only when the copy really worked */
+const toast=$('toast');let tt;
+const say=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2200)};
+const legacyCopy=v=>{const t=document.createElement('textarea');t.value=v;t.setAttribute('readonly','');t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}t.remove();return ok};
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const v=b.dataset.copy;let ok=false;
+ if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(v);ok=true}catch(_){}}
+ if(!ok)ok=legacyCopy(v);
+ say(ok?'Copied: '+v:'Could not copy. Please select and copy: '+v);
+}));
+$('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
