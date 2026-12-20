@@ -94,41 +94,41 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 @media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.tile{aspect-ratio:auto;min-height:96px}.tile .ico{width:30px;bottom:10px;right:10px}.tile b{padding-right:40px}}
 
-/* products */
-.grp{display:flex;align-items:baseline;gap:12px;margin:30px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.grp h3{margin:0;font-size:14px;text-transform:uppercase;letter-spacing:.05em}
-.grp span{color:var(--mute);font-size:14px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden}
-.card .img{position:relative;aspect-ratio:16/10;background:var(--soft) center/cover no-repeat;transition:transform .35s}
-.card .frame{overflow:hidden}
+/* products: 4 equal cards (PC 4 cols, tablet/mobile 2 cols) */
+#products{padding-block:clamp(40px,5vw,64px)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden;transition:border-color .2s}
+.card:hover{border-color:#c9d1e3}
+.card .frame{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;overflow:hidden}
+.card .img{position:relative;aspect-ratio:4/3;background:var(--soft) center/cover no-repeat;transition:transform .35s}
+.card[data-cat=metal] .img{background-color:var(--navy-t)}
 .card:hover .img.has-img{transform:scale(1.03)}
-.card .img .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;color:var(--navy);opacity:.28}
+.card .img .ico{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;color:var(--navy);opacity:.28}
 .card .img.has-img::before{background:none}
-.card .body{display:flex;flex-direction:column;padding:16px 18px 18px;flex:1}
-.card p{color:var(--mute);font-size:15px;margin:0 0 14px}
-.act{margin-top:auto;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.more{font:600 14px Montserrat,sans-serif;color:var(--navy);background:none;border:0;padding:8px 0;cursor:pointer}
+.card .body{display:flex;flex-direction:column;padding:14px 16px 16px;flex:1}
+.lbl{font:600 11px/1.4 Montserrat,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:0 0 4px}
+.lbl.ind{color:var(--sky-t)}
+.card h3{min-height:2.6em;display:flex;align-items:flex-start;margin:0 0 6px}
+.card .desc{color:var(--mute);font-size:14.5px;line-height:1.55;margin:0 0 14px;min-height:4.65em}
+.act{margin-top:auto;display:flex;gap:10px;align-items:center;justify-content:space-between;min-height:36px}
+.more{font:600 14px Montserrat,sans-serif;color:var(--navy);background:none;border:0;padding:8px 0;cursor:pointer;white-space:nowrap}
 .more::after{content:" \2192";transition:margin .2s}
 .more:hover::after{margin-left:3px}
-.enq{font:600 13px Montserrat,sans-serif;color:var(--navy);background:#fff;border:1.5px solid var(--navy);border-radius:3px;min-height:36px;padding:0 14px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.enq{font:600 13px Montserrat,sans-serif;color:var(--navy);background:#fff;border:1.5px solid var(--navy);border-radius:3px;min-height:36px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;white-space:nowrap}
 .enq:hover{background:var(--navy);color:#fff}
-.card.ind{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
-.card.ind .frame{height:100%}
-.card.ind .img{aspect-ratio:auto;height:100%;min-height:180px;background-color:var(--navy-t)}
-.card.ind .body{border-left:3px solid var(--navy)}
-@media (max-width:900px){.cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:1100px) and (min-width:901px){.act{flex-direction:column;align-items:stretch}.more{text-align:left}.enq{width:100%}}
+@media (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card .img{aspect-ratio:16/9}.card .desc{min-height:0}}
+@media (max-width:600px){.card .img{aspect-ratio:4/3}}
 @media (max-width:600px){
- .cards{grid-template-columns:minmax(0,1fr);gap:12px}
- .card,.card.ind{display:grid;grid-template-columns:96px minmax(0,1fr)}
- .card .frame,.card .img{height:100%}
- .card .img{aspect-ratio:auto;min-height:0}
- .card.ind .img{min-height:0}
+ .cards{gap:10px;margin-top:16px}
+ .card .body{padding:10px 12px 12px}
+ .card h3{font-size:15px;min-height:2.6em}
+ .card .desc{display:none}
+ .lx{display:none}
  .card .img .ico{width:40px}
- .card .body{padding:12px 14px}
- .card.ind .body{border-left:0}
- .card p{font-size:14.5px;margin-bottom:8px}
- .grp span{display:none}
+ .act{flex-direction:column;align-items:stretch;gap:6px}
+ .more{padding:4px 0;font-size:13px;text-align:left}
+ .enq{width:100%;min-height:36px}
 }
 
 /* detail dialog */
@@ -216,7 +216,7 @@ footer p{margin:0}
    <a class="tile" href="#products" data-open="food" data-img=""><small>Consumer goods</small><b>Food</b></a>
    <a class="tile" href="#products" data-open="fragrance" data-img=""><small>Consumer goods</small><b>Air fresheners</b></a>
    <a class="tile" href="#products" data-open="cosmetics" data-img=""><small>Consumer goods</small><b>Cosmetics</b></a>
-   <a class="tile ind" href="#industrial" data-open="metal" data-img=""><small>Industrial materials</small><b>Recycled non-ferrous metals</b></a>
+   <a class="tile ind" href="#products" data-open="metal" data-img=""><small>Industrial materials</small><b>Recycled non-ferrous metals</b></a>
   </div>
  </div>
 </div>
@@ -225,33 +225,28 @@ footer p{margin:0}
  <div class="wrap">
   <p class="k">Products</p>
   <h2>Four product lines from Korea</h2>
-  <p class="lead">Consumer goods for importers, distributors and retailers, and recycled metal materials for industrial buyers.</p>
-
-  <div class="grp"><h3>Consumer goods</h3><span>Food, air fresheners, cosmetics</span></div>
   <div class="cards">
    <article class="card" data-cat="food">
-    <div class="frame"><div class="img" data-img="" role="img" aria-label="Korean food products"></div></div>
-    <div class="body"><h3>Food</h3><p>Packaged Korean food for importers, distributors and retailers.</p>
+    <button class="frame" type="button" data-open="food" aria-label="View details: Food"><div class="img" data-img="" role="img" aria-label="Korean food products"></div></button>
+    <div class="body"><p class="lbl">Consumer<span class="lx"> goods</span></p><h3>Food</h3><p class="desc">Packaged Korean food for importers, distributors and retailers.</p>
      <div class="act"><button class="more" type="button" data-open="food">View details</button><a class="enq" href="#contact" data-ask="food">Enquire</a></div></div>
    </article>
    <article class="card" data-cat="fragrance">
-    <div class="frame"><div class="img" data-img="" role="img" aria-label="Air freshener products"></div></div>
-    <div class="body"><h3>Air fresheners</h3><p>Air fresheners and fragrance products for homes, cars and businesses.</p>
+    <button class="frame" type="button" data-open="fragrance" aria-label="View details: Air fresheners"><div class="img" data-img="" role="img" aria-label="Air freshener products"></div></button>
+    <div class="body"><p class="lbl">Consumer<span class="lx"> goods</span></p><h3>Air fresheners</h3><p class="desc">Air fresheners and fragrance products for homes, cars and businesses.</p>
      <div class="act"><button class="more" type="button" data-open="fragrance">View details</button><a class="enq" href="#contact" data-ask="fragrance">Enquire</a></div></div>
    </article>
    <article class="card" data-cat="cosmetics">
-    <div class="frame"><div class="img" data-img="" role="img" aria-label="Korean cosmetics products"></div></div>
-    <div class="body"><h3>Cosmetics</h3><p>Korean skincare and personal care products.</p>
+    <button class="frame" type="button" data-open="cosmetics" aria-label="View details: Cosmetics"><div class="img" data-img="" role="img" aria-label="Korean cosmetics products"></div></button>
+    <div class="body"><p class="lbl">Consumer<span class="lx"> goods</span></p><h3>Cosmetics</h3><p class="desc">Korean skincare and personal care products.</p>
      <div class="act"><button class="more" type="button" data-open="cosmetics">View details</button><a class="enq" href="#contact" data-ask="cosmetics">Enquire</a></div></div>
    </article>
+   <article class="card" data-cat="metal">
+    <button class="frame" type="button" data-open="metal" aria-label="View details: Recycled non-ferrous metals"><div class="img" data-img="" role="img" aria-label="Recycled non-ferrous metal materials"></div></button>
+    <div class="body"><p class="lbl ind">Industrial<span class="lx"> materials</span></p><h3>Recycled non-ferrous metals</h3><p class="desc">Raw materials from recycled non-ferrous metals for industrial buyers.</p>
+     <div class="act"><button class="more" type="button" data-open="metal">View details</button><a class="enq" href="#contact" data-ask="metal">Enquire</a></div></div>
+   </article>
   </div>
-
-  <div class="grp" id="industrial"><h3>Industrial materials</h3><span>For manufacturers and processors</span></div>
-  <article class="card ind" data-cat="metal">
-   <div class="frame"><div class="img" data-img="" role="img" aria-label="Recycled non-ferrous metal materials"></div></div>
-   <div class="body"><h3>Recycled non-ferrous metals</h3><p>Raw materials produced from recycled non-ferrous metals, supplied to industrial buyers.</p>
-    <div class="act"><button class="more" type="button" data-open="metal">View details</button><a class="enq" href="#contact" data-ask="metal">Enquire</a></div></div>
-  </article>
  </div>
 </section>
 
